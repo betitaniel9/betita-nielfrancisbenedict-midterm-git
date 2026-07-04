@@ -1,7 +1,14 @@
 * {
     font-family: 'Poppins', sans-serif;
 }
-
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50;
+    margin: 90;
+    border: 2px solid #000000;
+}
 .NameTitle {
     color: #000000;
 }
